@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover TechNova Store, your ultimate electronics and gadgets destination. Experience premium online shopping for laptops, smartphones, smartwatches, and gaming accessories. Powered by AI shopping recommendations.">
+    <meta name="keywords" content="TechNova, electronics, gadgets, smartphone, laptop, smartwatch, headphones, gaming, shopping, AI store">
+    <meta name="author" content="TechNova Store">
+    
+    <title>TechNova Store | Future of Gadgets & Electronics</title>
+    
+    <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- FontAwesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- --- Header & Sticky Navbar --- -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-microchip"></i>
+                <span>TechNova</span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#offers" class="nav-link">Offers</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <!-- Navbar Actions -->
+            <div class="nav-actions">
+                <!-- Search bar -->
+                <div class="search-bar-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" class="search-input" id="search-input" placeholder="Search gadgets...">
+                </div>
+                
+                <!-- Wishlist Icon -->
+                <button class="action-btn" id="wishlist-trigger" aria-label="Open Wishlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="wishlist-badge">0</span>
+                </button>
+                
+                <!-- Cart Icon -->
+                <button class="action-btn" id="cart-trigger" aria-label="Open Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge" id="cart-badge">0</span>
+                </button>
+                
+                <!-- Hamburger Button (Mobile) -->
+                <button class="hamburger" id="hamburger-trigger" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- --- Mobile Navigation Drawer --- -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+        <div class="mobile-nav-header">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-microchip"></i>
+                <span>TechNova</span>
+            </a>
+            <button class="drawer-close" id="mobile-nav-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="mobile-search-container">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" class="search-input" id="mobile-search-input" placeholder="Search products..." style="width: 100%;">
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="mobile-nav-link active" onclick="closeMobileMenu()">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link" onclick="closeMobileMenu()">About</a></li>
+            <li><a href="#categories" class="mobile-nav-link" onclick="closeMobileMenu()">Categories</a></li>
+            <li><a href="#products" class="mobile-nav-link" onclick="closeMobileMenu()">Products</a></li>
+            <li><a href="#offers" class="mobile-nav-link" onclick="closeMobileMenu()">Offers</a></li>
+            <li><a href="#contact" class="mobile-nav-link" onclick="closeMobileMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- --- Section 1: Home (Hero Banner) --- -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-info">
+                <div class="hero-tagline">
+                    <i class="fa-solid fa-bolt"></i> Exclusive Tech Launch Sale
+                </div>
+                <h1 class="hero-title text-gradient">Discover the Latest Technology at the Best Prices</h1>
+                <p class="hero-description">Experience the future today. TechNova Store brings you a handpicked collection of ultra-premium electronics, state-of-the-art smartphones, supercharged gaming rigs, and high-fidelity smart gear designed for the modern lifestyle.</p>
+                <div class="hero-btns">
+                    <a href="#products" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#categories" class="btn btn-secondary">Explore Categories</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <!-- Generated hero banner by AI -->
+                <img src="assets/hero_banner.png" alt="Futuristic premium tech gadgets collection banner" width="600" height="400">
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Section 2: About Us --- -->
+    <section class="section-padding" id="about">
+        <div class="container">
+            <h2 class="section-title">About <span>TechNova Store</span></h2>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="glass-card" style="padding: 2rem; border-radius: var(--border-radius-lg); text-align: center; background: radial-gradient(circle at 10% 20%, rgba(0,180,216,0.05) 0%, rgba(0,0,0,0) 100%);">
+                        <i class="fa-solid fa-network-wired" style="font-size: 5rem; color: var(--accent-blue); margin-bottom: 1.5rem;"></i>
+                        <h4 style="font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem;">Future-Proofing Your Living Space</h4>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;">Empowering developers, gamers, and tech enthusiasts with advanced computing hardware and state-of-the-art electronics.</p>
+                    </div>
+                </div>
+                <div class="about-info">
+                    <h3>Next-Generation Electronics Delivered</h3>
+                    <p>Founded in 2024, TechNova Store has grown from a specialized online electronics outlet into a leading consumer technology provider. We bridge the gap between global innovations and electronics lovers, offering premium, authentic items curated with detail and technical precision.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feat-item">
+                            <i class="fa-solid fa-bullseye about-feat-icon"></i>
+                            <div>
+                                <h5 class="about-feat-title">Our Mission</h5>
+                                <p class="about-feat-desc">To make high-performance consumer gadgets and professional electronics accessible to everyone at reasonable pricing.</p>
+                            </div>
+                        </div>
+                        <div class="about-feat-item">
+                            <i class="fa-solid fa-eye about-feat-icon"></i>
+                            <div>
+                                <h5 class="about-feat-title">Our Vision</h5>
+                                <p class="about-feat-desc">To establish a premium global e-commerce hub powered by interactive AI tools and custom smart-shopping assistants.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-num">50K+</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">100%</div>
+                            <div class="stat-label">Genuine Products</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num">24h</div>
+                            <div class="stat-label">Delivery Guarantee</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Section 3: Categories --- -->
+    <section class="section-padding" id="categories" style="background: rgba(11, 21, 40, 0.2);">
+        <div class="container">
+            <h2 class="section-title">Explore <span>Categories</span></h2>
+            <div class="categories-grid" id="categories-container">
+                <!-- Smartphone Category -->
+                <div class="category-card glass-card" data-category="Smartphones">
+                    <div class="category-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3 class="category-title">Smartphones</h3>
+                </div>
+                <!-- Laptop Category -->
+                <div class="category-card glass-card" data-category="Laptops">
+                    <div class="category-icon"><i class="fa-solid fa-laptop"></i></div>
+                    <h3 class="category-title">Laptops</h3>
+                </div>
+                <!-- Smartwatches Category -->
+                <div class="category-card glass-card" data-category="Smartwatches">
+                    <div class="category-icon"><i class="fa-solid fa-stopwatch"></i></div>
+                    <h3 class="category-title">Smartwatches</h3>
+                </div>
+                <!-- Headphones Category -->
+                <div class="category-card glass-card" data-category="Headphones">
+                    <div class="category-icon"><i class="fa-solid fa-headphones"></i></div>
+                    <h3 class="category-title">Headphones</h3>
+                </div>
+                <!-- Gaming Category -->
+                <div class="category-card glass-card" data-category="Gaming">
+                    <div class="category-icon"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3 class="category-title">Gaming Gear</h3>
+                </div>
+                <!-- Accessories Category -->
+                <div class="category-card glass-card" data-category="Accessories">
+                    <div class="category-icon"><i class="fa-solid fa-keyboard"></i></div>
+                    <h3 class="category-title">Accessories</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Section 4: Featured Products --- -->
+    <section class="section-padding" id="products">
+        <div class="container">
+            <h2 class="section-title">Featured <span>Products</span></h2>
+            
+            <div class="filter-row">
+                <!-- Category Tabs -->
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-filter="all">All Products</button>
+                    <button class="filter-tab" data-filter="Smartphones">Smartphones</button>
+                    <button class="filter-tab" data-filter="Laptops">Laptops</button>
+                    <button class="filter-tab" data-filter="Smartwatches">Smartwatches</button>
+                    <button class="filter-tab" data-filter="Headphones">Headphones</button>
+                    <button class="filter-tab" data-filter="Gaming">Gaming Accessories</button>
+                    <button class="filter-tab" data-filter="Accessories">Computer Accessories</button>
+                </div>
+                
+                <div style="font-size: 0.9rem; color: var(--text-secondary);" id="products-count-label">
+                    Showing all products
+                </div>
+            </div>
+            
+            <!-- Products Grid -->
+            <div class="products-grid" id="products-grid">
+                <!-- Loaded dynamically from JS for complete product states and logic -->
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Section 5: Special Offers --- -->
+    <section class="section-padding" id="offers" style="background: rgba(11, 21, 40, 0.2);">
+        <div class="container">
+            <h2 class="section-title">Special <span>Offers</span></h2>
+            <div class="offers-grid">
+                <!-- Promo 1 -->
+                <div class="offer-banner glass-card offer-bg-grad-1">
+                    <span class="offer-tag">Limited Time Only</span>
+                    <h3 class="offer-title">Up to 50% Off</h3>
+                    <p class="offer-desc">Save big on premium headphones, true wireless earbuds, and professional studio equipment.</p>
+                    <a href="#products" class="btn btn-primary offer-btn" data-filter-redirect="Headphones">Shop Audio Sale</a>
+                </div>
+                <!-- Promo 2 -->
+                <div class="offer-banner glass-card offer-bg-grad-2">
+                    <span class="offer-tag">Flash Sale Live</span>
+                    <h3 class="offer-title">New Arrivals</h3>
+                    <p class="offer-desc">Supercharge your productivity with the latest high-performance gaming laptops and smartwatches.</p>
+                    <a href="#products" class="btn btn-secondary offer-btn" data-filter-redirect="Laptops">Explore New Releases</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Section 6: Why Shop With Us --- -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Why Shop <span>With Us</span></h2>
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3 class="feature-title">Secure Payments</h3>
+                    <p class="feature-desc">Encrypted checkout pathways guarding your transaction details.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                    <h3 class="feature-title">Fast Delivery</h3>
+                    <p class="feature-desc">Same-day handling and priority door-to-door shipping networks.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><i class="fa-solid fa-rotate-left"></i></div>
+                    <h3 class="feature-title">Easy Returns</h3>
+                    <p class="feature-desc">Hassle-free 30-day return policy for ultimate peace of mind.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3 class="feature-title">24/7 Support</h3>
+                    <p class="feature-desc">A professional helpdesk ready to resolve shopping requests.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><i class="fa-solid fa-certificate"></i></div>
+                    <h3 class="feature-title">Genuine Products</h3>
+                    <p class="feature-desc">All products are sourced directly from verified manufacturer distributors.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="feature-card glass-card">
+                    <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h3 class="feature-title">Best Prices</h3>
+                    <p class="feature-desc">We match any competitor catalog prices on verified electronics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Section 7: Customer Reviews --- -->
+    <section class="section-padding" style="background: rgba(11, 21, 40, 0.2);">
+        <div class="container">
+            <h2 class="section-title">Customer <span>Reviews</span></h2>
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card glass-card">
+                    <div class="rating-container" style="margin-bottom: 1rem;">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-quote">"TechNova has completely changed how I source hardware for my development team. The Nebula 15 laptop handles heavy compiler workloads easily. The delivery took less than 24 hours. Incredible service!"</p>
+                    <div class="review-user">
+                        <div class="avatar">AM</div>
+                        <div>
+                            <h4 class="user-name">Andrew Miller</h4>
+                            <span class="user-role">Lead Software Architect</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="review-card glass-card">
+                    <div class="rating-container" style="margin-bottom: 1rem;">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-quote">"Buying audio equipment online can be risky, but the SoundWave headphones I got sound pristine. Their chatbot recommended it when I said I wanted something with active noise canceling under $300. Highly recommend!"</p>
+                    <div class="review-user">
+                        <div class="avatar">SC</div>
+                        <div>
+                            <h4 class="user-name">Sarah Chen</h4>
+                            <span class="user-role">Audio Engineer & Producer</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="review-card glass-card">
+                    <div class="rating-container" style="margin-bottom: 1rem;">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="review-quote">"Excellent gaming accessories catalog! The Apex Pro gaming mouse has zero lag and matches my setup beautifully. Customer support was extremely helpful in answering my query about firmware updates."</p>
+                    <div class="review-user">
+                        <div class="avatar">LH</div>
+                        <div>
+                            <h4 class="user-name">Lucas Harris</h4>
+                            <span class="user-role">Competitive E-Sports Player</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Section 8: FAQ --- -->
+    <section class="section-padding" id="faq">
+        <div class="container">
+            <h2 class="section-title">Common <span>Questions</span></h2>
+            <div class="faq-container">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-header">
+                        Are all products at TechNova Store authentic?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Yes, absolutely. We source all our smartphones, laptops, smartwatches, and accessories directly from authorized factory distributors. Every item comes with its original retail packaging, certification stickers, and standard manufacturer warranty details.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ Item 2 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-header">
+                        How long does delivery take?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Delivery usually takes 1 to 3 business days depending on your location. Metro orders placed before 2:00 PM are processed and shipped the same day, qualifying for next-day priority delivery.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ Item 3 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-header">
+                        What is your return and refund policy?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            We offer a 30-day hassle-free return window for all products. The product must be returned in its original, unopened packaging, and in unused condition. Refunds are credited back to your original payment card within 3-5 business days after inspection.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ Item 4 -->
+                <div class="faq-item glass-card">
+                    <button class="faq-header">
+                        Do you ship internationally?
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-body">
+                        <div class="faq-content">
+                            Yes, we provide international courier shipping to over 80 countries. Shipping fees and custom duty estimates are calculated dynamically at the checkout screen depending on your address and package dimensions.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Section 9: Contact --- -->
+    <section class="section-padding" id="contact" style="background: rgba(11, 21, 40, 0.2);">
+        <div class="container">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-grid">
+                <!-- Info Column -->
+                <div class="contact-info-col">
+                    <div>
+                        <h3 style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 700; margin-bottom: 1rem; color: var(--white);">Store Information</h3>
+                        <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">Have questions about technical product specifications or shipping timelines? Contact our dedicated client service team directly through details below.</p>
+                    </div>
+                    
+                    <div class="contact-details">
+                        <!-- Email -->
+                        <div class="contact-item">
+                            <div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4 class="contact-label">Email Support</h4>
+                                <a href="mailto:support@technova.com" class="contact-value">support@technova.com</a>
+                            </div>
+                        </div>
+                        <!-- Phone -->
+                        <div class="contact-item">
+                            <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4 class="contact-label">Call Support</h4>
+                                <a href="tel:+18005550199" class="contact-value">+1 (800) 555-0199</a>
+                            </div>
+                        </div>
+                        <!-- Address -->
+                        <div class="contact-item">
+                            <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4 class="contact-label">Store Location</h4>
+                                <span class="contact-value">Suite 104, Tech Plaza, Silicon Boulevard, San Jose, CA 95131</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Maps placeholder -->
+                    <div class="map-placeholder">
+                        <div class="map-overlay">
+                            <i class="fa-solid fa-location-crosshairs map-icon"></i>
+                            <div>
+                                <h4 style="font-family: var(--font-heading); color: var(--white); font-weight: 600; font-size: 1.05rem;">Interactive Map Sandbox</h4>
+                                <p style="color: var(--text-muted); font-size: 0.8rem; margin-top: 0.2rem;">San Jose Headquarters, Silicon Valley</p>
+                            </div>
+                            <a href="https://maps.google.com" target="_blank" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.8rem;"><i class="fa-solid fa-map-location-dot"></i> Open Google Maps</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Social Media Links -->
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://twitter.com" target="_blank" class="social-btn" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com" target="_blank" class="social-btn" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Form Column -->
+                <form class="contact-form glass-card" id="contact-form" novalidate>
+                    <h3 style="font-family: var(--font-heading); font-size: 1.8rem; font-weight: 700; margin-bottom: 1.5rem; color: var(--white);">Send Message</h3>
+                    
+                    <div class="form-group">
+                        <label for="contact-name" class="form-label">Full Name</label>
+                        <input type="text" id="contact-name" class="form-input" placeholder="e.g. Sarah Connor" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-email" class="form-label">Email Address</label>
+                        <input type="email" id="contact-email" class="form-input" placeholder="e.g. sarah@example.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-subject" class="form-label">Subject</label>
+                        <input type="text" id="contact-subject" class="form-input" placeholder="e.g. Order #5931 Inquiry" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-message" class="form-label">Your Message</label>
+                        <textarea id="contact-message" class="form-input" placeholder="Write your comments here..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message <i class="fa-regular fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- --- Newsletter Section --- -->
+    <section class="section-padding newsletter-section">
+        <div class="container newsletter-content">
+            <h2 class="newsletter-title">Subscribe to Our Newsletter</h2>
+            <p class="newsletter-desc">Get weekly emails containing handpicked deals, product comparisons, firmware updates, and subscriber-only discount coupons.</p>
+            <form class="newsletter-form" id="newsletter-form" novalidate>
+                <input type="email" class="newsletter-input" id="newsletter-email" placeholder="Your premium email address" required>
+                <button type="submit" class="btn btn-primary">Join Club <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- --- Section 10: Footer --- -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-logo-desc">
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>TechNova</span>
+                </a>
+                <p class="footer-desc">Premium electronics and consumer technology platform helping enthusiasts access the finest innovations at matched pricing.</p>
+            </div>
+            <!-- Quick Links -->
+            <div>
+                <h4 class="footer-col-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home" class="footer-link">Home Portal</a></li>
+                    <li><a href="#about" class="footer-link">About TechNova</a></li>
+                    <li><a href="#products" class="footer-link">Product Catalog</a></li>
+                    <li><a href="#offers" class="footer-link">Special Promo Sales</a></li>
+                    <li><a href="#contact" class="footer-link">Contact Support</a></li>
+                </ul>
+            </div>
+            <!-- Categories -->
+            <div>
+                <h4 class="footer-col-title">Categories</h4>
+                <ul class="footer-links">
+                    <li><a href="#products" class="footer-link" data-filter-link="Smartphones">Smartphones</a></li>
+                    <li><a href="#products" class="footer-link" data-filter-link="Laptops">Laptops</a></li>
+                    <li><a href="#products" class="footer-link" data-filter-link="Smartwatches">Smartwatches</a></li>
+                    <li><a href="#products" class="footer-link" data-filter-link="Headphones">Headphones</a></li>
+                    <li><a href="#products" class="footer-link" data-filter-link="Gaming">Gaming Gear</a></li>
+                </ul>
+            </div>
+            <!-- Customer Support -->
+            <div>
+                <h4 class="footer-col-title">Customer Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#faq" class="footer-link">FAQ & Help Center</a></li>
+                    <li><a href="#contact" class="footer-link">Warranty Returns</a></li>
+                    <li><a href="#contact" class="footer-link">Shipping Logistics</a></li>
+                    <li><a href="#contact" class="footer-link">Secure Checkouts</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Bottom Footer -->
+        <div class="container footer-bottom">
+            <p class="copyright">&copy; 2026 TechNova Store. All Rights Reserved.</p>
+            <div class="footer-legal-links">
+                <a href="#" class="legal-link">Privacy Policy</a>
+                <a href="#" class="legal-link">Terms & Conditions</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- --- Drawers & Overlays --- -->
+
+    <!-- Cart Drawer -->
+    <div class="drawer-overlay" id="cart-overlay"></div>
+    <div class="drawer" id="cart-drawer">
+        <div class="drawer-header">
+            <h3 class="drawer-title"><i class="fa-solid fa-cart-shopping"></i> Shopping Cart</h3>
+            <button class="drawer-close" id="cart-close" aria-label="Close Cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-body" id="cart-items-container">
+            <!-- Dynamic Items go here -->
+        </div>
+        <div class="drawer-footer" id="cart-footer-summary">
+            <div class="cart-summary-row">
+                <span class="cart-summary-label">Subtotal:</span>
+                <span class="cart-summary-value" id="cart-subtotal">$0.00</span>
+            </div>
+            <button class="btn btn-primary" id="checkout-btn" style="width: 100%;">Proceed to Checkout <i class="fa-solid fa-credit-card"></i></button>
+        </div>
+    </div>
+
+    <!-- Wishlist Drawer -->
+    <div class="drawer-overlay" id="wishlist-overlay"></div>
+    <div class="drawer" id="wishlist-drawer">
+        <div class="drawer-header">
+            <h3 class="drawer-title"><i class="fa-solid fa-heart"></i> My Wishlist</h3>
+            <button class="drawer-close" id="wishlist-close" aria-label="Close Wishlist"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="drawer-body" id="wishlist-items-container">
+            <!-- Dynamic Items go here -->
+        </div>
+    </div>
+
+    <!-- Product Detail Modal (Quick View) -->
+    <div class="modal-overlay" id="product-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-grid" id="modal-content-grid">
+                <!-- Injected dynamically from JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll To Top Button -->
+    <button class="scroll-top-btn" id="scroll-top-btn" aria-label="Scroll to Top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Floating AI Chatbot Widget -->
+    <button class="chatbot-trigger pulse-glow" id="chatbot-trigger" aria-label="Open AI Assistant">
+        <i class="fa-solid fa-robot"></i>
+    </button>
+    
+    <div class="chatbot-container glass-card" id="chatbot-container">
+        <!-- Chatbot Header -->
+        <div class="chatbot-header">
+            <div class="chatbot-bot-info">
+                <div class="chatbot-avatar"><i class="fa-solid fa-robot"></i></div>
+                <div>
+                    <h4 class="chatbot-bot-name">Nova AI</h4>
+                    <span class="chatbot-bot-status">Active Online</span>
+                </div>
+            </div>
+            <button class="drawer-close" id="chatbot-close" style="font-size: 1.2rem;" aria-label="Close Chat"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <!-- Chatbot Body (Messages) -->
+        <div class="chatbot-body" id="chatbot-messages">
+            <div class="chat-msg chat-msg-bot">
+                Hello, I am Nova, your AI shopping assistant! Ask me questions about our laptops, smartwatches, headphones, or phones and I will find the best recommendations for you.
+            </div>
+        </div>
+        <!-- Chatbot Footer (Input) -->
+        <div class="chatbot-footer">
+            <input type="text" class="chatbot-input" id="chatbot-input" placeholder="Ask Nova (e.g. laptops, cheap audio)...">
+            <button class="chatbot-send-btn" id="chatbot-send-btn" aria-label="Send Message"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- Toast Notifications Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- JS Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
